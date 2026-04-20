@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rx1-assignment</title>
+  </head>
+  <body>
+    <div id="app">
+      <section>
+        <h1>Add Task</h1>
+        <input type="text" id="taskInput" placeholder="Task Name" />
+        <input
+          type="text"
+          id="taskDescription"
+          placeholder="Task Description"
+        />
+        <button id="addTaskButton">Add Task</button>
+
+        <h1>Remove Task</h1>
+        <input type="number" id="removeTaskId" placeholder="Task Id" />
+        <button id="removeTaskButton">Remove Task</button>
+
+        <ul id="taskListOutput"></ul>
+        <p id="totalTasks"></p>
+        
+      </section>
+    </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
